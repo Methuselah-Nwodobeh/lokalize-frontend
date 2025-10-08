@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="globeGrad" cx="30%" cy="30%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="50%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="url(#globeGrad)" stroke="#dc2626" stroke-width="2"/>
+  
+  <!-- Globe lines -->
+  <g stroke="#ffffff" stroke-width="2" fill="none" opacity="0.9">
+    <!-- Vertical lines -->
+    <ellipse cx="32" cy="32" rx="20" ry="28"/>
+    <ellipse cx="32" cy="32" rx="12" ry="28"/>
+    <ellipse cx="32" cy="32" rx="4" ry="28"/>
+    
+    <!-- Horizontal lines -->
+    <line x1="6" y1="32" x2="58" y2="32"/>
+    <ellipse cx="32" cy="32" rx="28" ry="10"/>
+    <ellipse cx="32" cy="32" rx="28" ry="20"/>
+  </g>
+  
+  <!-- Location pin/marker -->
+  <g transform="translate(32, 20)">
+    <circle cx="0" cy="0" r="6" fill="#fbbf24" stroke="#ffffff" stroke-width="1"/>
+    <circle cx="0" cy="0" r="3" fill="#dc2626"/>
+  </g>
+  
+  <!-- Lokalize "L" stylized -->
+  <g transform="translate(22, 42)" fill="#ffffff" font-family="Arial, sans-serif" font-weight="bold" font-size="16">
+    <text x="0" y="0">L</text>
+  </g>
+</svg>

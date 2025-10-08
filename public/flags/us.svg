@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <g fill-rule="evenodd">
+    <g stroke-width="1pt">
+      <path fill="#bd3d44" d="M0 0h640v480H0z"/>
+      <path d="M0 55.3h640M0 129h640M0 203h640M0 277h640M0 351h640M0 425h640" stroke="#fff" stroke-width="37"/>
+      <path d="M0 92.2h640M0 166h640M0 240h640M0 314h640M0 388h640" stroke="#bd3d44" stroke-width="37"/>
+    </g>
+    <path fill="#192f5d" d="M0 0h364.8v258.5H0z"/>
+    
+    <!-- Stars arranged in proper US flag pattern -->
+    <g fill="#fff">
+      <!-- Define single star -->
+      <path id="star" d="m7.5 0 2.31 7.09h7.44l-6.02 4.37 2.3 7.09L7.5 14.18l-5.53 4.37 2.3-7.09L-2.75 7.09h7.44z"/>
+      
+      <!-- Row 1: 6 stars -->
+      <use href="#star" x="30" y="30"/>
+      <use href="#star" x="90" y="30"/>
+      <use href="#star" x="150" y="30"/>
+      <use href="#star" x="210" y="30"/>
+      <use href="#star" x="270" y="30"/>
+      <use href="#star" x="330" y="30"/>
+      
+      <!-- Row 2: 5 stars -->
+      <use href="#star" x="60" y="58"/>
+      <use href="#star" x="120" y="58"/>
+      <use href="#star" x="180" y="58"/>
+      <use href="#star" x="240" y="58"/>
+      <use href="#star" x="300" y="58"/>
+      
+      <!-- Row 3: 6 stars -->
+      <use href="#star" x="30" y="86"/>
+      <use href="#star" x="90" y="86"/>
+      <use href="#star" x="150" y="86"/>
+      <use href="#star" x="210" y="86"/>
+      <use href="#star" x="270" y="86"/>
+      <use href="#star" x="330" y="86"/>
+      
+      <!-- Row 4: 5 stars -->
+      <use href="#star" x="60" y="114"/>
+      <use href="#star" x="120" y="114"/>
+      <use href="#star" x="180" y="114"/>
+      <use href="#star" x="240" y="114"/>
+      <use href="#star" x="300" y="114"/>
+      
+      <!-- Row 5: 6 stars -->
+      <use href="#star" x="30" y="142"/>
+      <use href="#star" x="90" y="142"/>
+      <use href="#star" x="150" y="142"/>
+      <use href="#star" x="210" y="142"/>
+      <use href="#star" x="270" y="142"/>
+      <use href="#star" x="330" y="142"/>
+      
+      <!-- Row 6: 5 stars -->
+      <use href="#star" x="60" y="170"/>
+      <use href="#star" x="120" y="170"/>
+      <use href="#star" x="180" y="170"/>
+      <use href="#star" x="240" y="170"/>
+      <use href="#star" x="300" y="170"/>
+      
+      <!-- Row 7: 6 stars -->
+      <use href="#star" x="30" y="198"/>
+      <use href="#star" x="90" y="198"/>
+      <use href="#star" x="150" y="198"/>
+      <use href="#star" x="210" y="198"/>
+      <use href="#star" x="270" y="198"/>
+      <use href="#star" x="330" y="198"/>
+      
+      <!-- Row 8: 5 stars -->
+      <use href="#star" x="60" y="226"/>
+      <use href="#star" x="120" y="226"/>
+      <use href="#star" x="180" y="226"/>
+      <use href="#star" x="240" y="226"/>
+      <use href="#star" x="300" y="226"/>
+      
+      <!-- Row 9: 4 stars -->
+      <use href="#star" x="30" y="254"/>
+      <use href="#star" x="90" y="254"/>
+      <use href="#star" x="150" y="254"/>
+      <use href="#star" x="210" y="254"/>
+    </g>
+  </g>
+</svg>
